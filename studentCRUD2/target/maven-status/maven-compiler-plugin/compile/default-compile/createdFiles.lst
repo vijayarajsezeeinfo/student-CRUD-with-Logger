@@ -1,0 +1,5 @@
+com\example\studentCRUD2\Service\StudentService.class
+com\example\studentCRUD2\Repository\StudentRepository.class
+com\example\studentCRUD2\StudentCrud2Application.class
+com\example\studentCRUD2\Controller\StudentController.class
+com\example\studentCRUD2\Model\Student.class

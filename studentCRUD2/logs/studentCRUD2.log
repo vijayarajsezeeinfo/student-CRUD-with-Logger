@@ -1,0 +1,157 @@
+2026-05-27T14:28:34.334+05:30  INFO 19148 --- [studentCRUD2] [main] c.e.s.StudentCrud2Application            : Starting StudentCrud2Application using Java 21.0.11 with PID 19148 (C:\Users\admin\Downloads\studentCRUD2\studentCRUD2\target\classes started by admin in C:\Users\admin\Downloads\studentCRUD2\studentCRUD2)
+2026-05-27T14:28:34.336+05:30 DEBUG 19148 --- [studentCRUD2] [main] c.e.s.StudentCrud2Application            : Running with Spring Boot v3.5.0, Spring v6.2.7
+2026-05-27T14:28:34.337+05:30  INFO 19148 --- [studentCRUD2] [main] c.e.s.StudentCrud2Application            : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T14:28:35.104+05:30  INFO 19148 --- [studentCRUD2] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T14:28:35.173+05:30  INFO 19148 --- [studentCRUD2] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 54 ms. Found 1 JPA repository interface.
+2026-05-27T14:28:35.762+05:30  INFO 19148 --- [studentCRUD2] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-27T14:28:35.780+05:30  INFO 19148 --- [studentCRUD2] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T14:28:35.781+05:30  INFO 19148 --- [studentCRUD2] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2026-05-27T14:28:35.850+05:30  INFO 19148 --- [studentCRUD2] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-27T14:28:35.851+05:30  INFO 19148 --- [studentCRUD2] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1432 ms
+2026-05-27T14:28:36.430+05:30  INFO 19148 --- [studentCRUD2] [main] org.ehcache.core.EhcacheManager          : Cache 'studentById' created in EhcacheManager.
+2026-05-27T14:28:36.435+05:30  INFO 19148 --- [studentCRUD2] [main] org.ehcache.core.EhcacheManager          : Cache 'studentList' created in EhcacheManager.
+2026-05-27T14:28:36.456+05:30  INFO 19148 --- [studentCRUD2] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/studentCRUD2/studentCRUD2/target/classes/ehcache.xml,Cache=studentById
+2026-05-27T14:28:36.458+05:30  INFO 19148 --- [studentCRUD2] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/studentCRUD2/studentCRUD2/target/classes/ehcache.xml,Cache=studentList
+2026-05-27T14:28:36.606+05:30  INFO 19148 --- [studentCRUD2] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-27T14:28:36.720+05:30  INFO 19148 --- [studentCRUD2] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.15.Final
+2026-05-27T14:28:36.787+05:30  INFO 19148 --- [studentCRUD2] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-27T14:28:37.308+05:30  INFO 19148 --- [studentCRUD2] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T14:28:37.355+05:30  INFO 19148 --- [studentCRUD2] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T14:28:37.894+05:30  INFO 19148 --- [studentCRUD2] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@746f8520
+2026-05-27T14:28:37.896+05:30  INFO 19148 --- [studentCRUD2] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T14:28:38.023+05:30  WARN 19148 --- [studentCRUD2] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T14:28:38.048+05:30  INFO 19148 --- [studentCRUD2] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.46
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-27T14:28:39.114+05:30  INFO 19148 --- [studentCRUD2] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T14:28:39.282+05:30  INFO 19148 --- [studentCRUD2] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T14:28:39.631+05:30  WARN 19148 --- [studentCRUD2] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T14:28:40.046+05:30  INFO 19148 --- [studentCRUD2] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T14:28:40.054+05:30  INFO 19148 --- [studentCRUD2] [main] c.e.s.StudentCrud2Application            : Started StudentCrud2Application in 6.423 seconds (process running for 9.806)
+2026-05-27T14:28:51.206+05:30  INFO 19148 --- [studentCRUD2] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27T14:28:51.206+05:30  INFO 19148 --- [studentCRUD2] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-27T14:28:51.208+05:30  INFO 19148 --- [studentCRUD2] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-05-27T14:28:51.249+05:30  INFO 19148 --- [studentCRUD2] [http-nio-8080-exec-2] c.e.s.Controller.StudentController       : Received Request: getAllStudents
+2026-05-27T14:28:51.255+05:30  INFO 19148 --- [studentCRUD2] [http-nio-8080-exec-2] c.e.studentCRUD2.Service.StudentService  : Hitting DB to access all students
+2026-05-27T14:28:51.533+05:30  INFO 19148 --- [studentCRUD2] [http-nio-8080-exec-2] c.e.studentCRUD2.Service.StudentService  : Taken 278ms to get all students data
+2026-05-27T14:29:15.286+05:30  INFO 19148 --- [studentCRUD2] [http-nio-8080-exec-3] c.e.s.Controller.StudentController       : Received Request: getStudentById with id=1
+2026-05-27T14:29:15.310+05:30  INFO 19148 --- [studentCRUD2] [http-nio-8080-exec-3] c.e.studentCRUD2.Service.StudentService  : Hitting DB to access student 1
+2026-05-27T14:29:15.337+05:30  INFO 19148 --- [studentCRUD2] [http-nio-8080-exec-3] c.e.studentCRUD2.Service.StudentService  : Taken 27ms to get student 1 
+2026-05-27T14:30:40.679+05:30  INFO 19148 --- [studentCRUD2] [http-nio-8080-exec-6] c.e.s.Controller.StudentController       : Received Request: getStudentById with id=1
+2026-05-27T14:31:03.761+05:30  INFO 19148 --- [studentCRUD2] [http-nio-8080-exec-7] c.e.s.Controller.StudentController       : Received Request: getStudentById with id=2
+2026-05-27T14:31:03.761+05:30  INFO 19148 --- [studentCRUD2] [http-nio-8080-exec-7] c.e.studentCRUD2.Service.StudentService  : Hitting DB to access student 2
+2026-05-27T14:31:03.773+05:30  INFO 19148 --- [studentCRUD2] [http-nio-8080-exec-7] c.e.studentCRUD2.Service.StudentService  : Taken 12ms to get student 2 
+2026-05-27T14:32:00.440+05:30  INFO 19148 --- [studentCRUD2] [http-nio-8080-exec-8] c.e.s.Controller.StudentController       : Received Request: getStudentById with id=2
+2026-05-27T14:33:01.371+05:30  INFO 19148 --- [studentCRUD2] [http-nio-8080-exec-1] c.e.s.Controller.StudentController       : Received Request: addStudent with payload Student(id=null, name=prahas, marks=99)
+2026-05-27T14:33:01.471+05:30  INFO 19148 --- [studentCRUD2] [http-nio-8080-exec-1] c.e.studentCRUD2.Service.StudentService  : Student 3 is added
+2026-05-27T14:33:01.471+05:30  INFO 19148 --- [studentCRUD2] [http-nio-8080-exec-1] c.e.studentCRUD2.Service.StudentService  : StudentList allEntries removed
+2026-05-27T14:33:48.702+05:30  INFO 19148 --- [studentCRUD2] [http-nio-8080-exec-2] c.e.s.Controller.StudentController       : Received Request: getAllStudents
+2026-05-27T14:33:48.703+05:30  INFO 19148 --- [studentCRUD2] [http-nio-8080-exec-2] c.e.studentCRUD2.Service.StudentService  : Hitting DB to access all students
+2026-05-27T14:33:48.713+05:30  INFO 19148 --- [studentCRUD2] [http-nio-8080-exec-2] c.e.studentCRUD2.Service.StudentService  : Taken 10ms to get all students data
+2026-05-27T14:35:25.683+05:30  INFO 19148 --- [studentCRUD2] [http-nio-8080-exec-5] c.e.s.Controller.StudentController       : Received Request: getStudentById with id=3
+2026-05-27T14:35:25.683+05:30  INFO 19148 --- [studentCRUD2] [http-nio-8080-exec-5] c.e.studentCRUD2.Service.StudentService  : Hitting DB to access student 3
+2026-05-27T14:35:25.688+05:30  INFO 19148 --- [studentCRUD2] [http-nio-8080-exec-5] c.e.studentCRUD2.Service.StudentService  : Taken 5ms to get student 3 
+2026-05-27T14:35:42.491+05:30  INFO 19148 --- [studentCRUD2] [http-nio-8080-exec-6] c.e.s.Controller.StudentController       : Received Request: getStudentById with id=3
+2026-05-27T14:37:56.118+05:30  INFO 19148 --- [studentCRUD2] [RMI TCP Connection(11)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2026-05-27T14:37:56.121+05:30  INFO 19148 --- [studentCRUD2] [RMI TCP Connection(11)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-27T14:37:56.132+05:30  INFO 19148 --- [studentCRUD2] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-05-27T14:37:56.136+05:30  INFO 19148 --- [studentCRUD2] [RMI TCP Connection(11)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T14:37:56.137+05:30  INFO 19148 --- [studentCRUD2] [RMI TCP Connection(11)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-27T14:37:56.149+05:30  INFO 19148 --- [studentCRUD2] [RMI TCP Connection(11)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-27T14:37:56.153+05:30  INFO 19148 --- [studentCRUD2] [RMI TCP Connection(11)-127.0.0.1] org.ehcache.core.EhcacheManager          : Cache 'studentById' removed from EhcacheManager.
+2026-05-27T14:37:56.154+05:30  INFO 19148 --- [studentCRUD2] [RMI TCP Connection(11)-127.0.0.1] org.ehcache.core.EhcacheManager          : Cache 'studentList' removed from EhcacheManager.
+2026-05-27T14:38:01.304+05:30  INFO 17336 --- [studentCRUD2] [main] c.e.s.StudentCrud2Application            : Starting StudentCrud2Application using Java 21.0.11 with PID 17336 (C:\Users\admin\Downloads\studentCRUD2\studentCRUD2\target\classes started by admin in C:\Users\admin\Downloads\studentCRUD2\studentCRUD2)
+2026-05-27T14:38:01.307+05:30 DEBUG 17336 --- [studentCRUD2] [main] c.e.s.StudentCrud2Application            : Running with Spring Boot v3.5.0, Spring v6.2.7
+2026-05-27T14:38:01.308+05:30  INFO 17336 --- [studentCRUD2] [main] c.e.s.StudentCrud2Application            : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T14:38:01.967+05:30  INFO 17336 --- [studentCRUD2] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T14:38:02.028+05:30  INFO 17336 --- [studentCRUD2] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 50 ms. Found 1 JPA repository interface.
+2026-05-27T14:38:02.469+05:30  INFO 17336 --- [studentCRUD2] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-27T14:38:02.484+05:30  INFO 17336 --- [studentCRUD2] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T14:38:02.485+05:30  INFO 17336 --- [studentCRUD2] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2026-05-27T14:38:02.555+05:30  INFO 17336 --- [studentCRUD2] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-27T14:38:02.555+05:30  INFO 17336 --- [studentCRUD2] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1196 ms
+2026-05-27T14:38:03.107+05:30  INFO 17336 --- [studentCRUD2] [main] org.ehcache.core.EhcacheManager          : Cache 'studentById' created in EhcacheManager.
+2026-05-27T14:38:03.110+05:30  INFO 17336 --- [studentCRUD2] [main] org.ehcache.core.EhcacheManager          : Cache 'studentList' created in EhcacheManager.
+2026-05-27T14:38:03.131+05:30  INFO 17336 --- [studentCRUD2] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/studentCRUD2/studentCRUD2/target/classes/ehcache.xml,Cache=studentById
+2026-05-27T14:38:03.133+05:30  INFO 17336 --- [studentCRUD2] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/studentCRUD2/studentCRUD2/target/classes/ehcache.xml,Cache=studentList
+2026-05-27T14:38:03.256+05:30  INFO 17336 --- [studentCRUD2] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-27T14:38:03.318+05:30  INFO 17336 --- [studentCRUD2] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.15.Final
+2026-05-27T14:38:03.358+05:30  INFO 17336 --- [studentCRUD2] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-27T14:38:03.664+05:30  INFO 17336 --- [studentCRUD2] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T14:38:03.698+05:30  INFO 17336 --- [studentCRUD2] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T14:38:04.078+05:30  INFO 17336 --- [studentCRUD2] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3c9971af
+2026-05-27T14:38:04.081+05:30  INFO 17336 --- [studentCRUD2] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T14:38:04.140+05:30  WARN 17336 --- [studentCRUD2] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T14:38:04.160+05:30  INFO 17336 --- [studentCRUD2] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.46
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-27T14:38:05.031+05:30  INFO 17336 --- [studentCRUD2] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T14:38:05.091+05:30  INFO 17336 --- [studentCRUD2] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T14:38:05.422+05:30  WARN 17336 --- [studentCRUD2] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T14:38:05.818+05:30  INFO 17336 --- [studentCRUD2] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T14:38:05.829+05:30  INFO 17336 --- [studentCRUD2] [main] c.e.s.StudentCrud2Application            : Started StudentCrud2Application in 5.168 seconds (process running for 5.887)
+2026-05-27T14:38:12.383+05:30  INFO 17336 --- [studentCRUD2] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27T14:38:12.383+05:30  INFO 17336 --- [studentCRUD2] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-27T14:38:12.384+05:30  INFO 17336 --- [studentCRUD2] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-05-27T14:38:12.432+05:30  INFO 17336 --- [studentCRUD2] [http-nio-8080-exec-2] c.e.s.Controller.StudentController       : Received Request: getStudentById with id=3
+2026-05-27T14:38:12.462+05:30  INFO 17336 --- [studentCRUD2] [http-nio-8080-exec-2] c.e.studentCRUD2.Service.StudentService  : Hitting DB to access student, student id=3
+2026-05-27T14:38:12.557+05:30  INFO 17336 --- [studentCRUD2] [http-nio-8080-exec-2] c.e.studentCRUD2.Service.StudentService  : Taken 95ms to get student 3 
+2026-05-27T14:38:52.719+05:30  INFO 17336 --- [studentCRUD2] [RMI TCP Connection(3)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2026-05-27T14:38:52.723+05:30  INFO 17336 --- [studentCRUD2] [RMI TCP Connection(3)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-27T14:38:52.734+05:30  INFO 17336 --- [studentCRUD2] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-05-27T14:38:52.738+05:30  INFO 17336 --- [studentCRUD2] [RMI TCP Connection(3)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T14:38:52.740+05:30  INFO 17336 --- [studentCRUD2] [RMI TCP Connection(3)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-27T14:38:52.749+05:30  INFO 17336 --- [studentCRUD2] [RMI TCP Connection(3)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-27T14:38:52.753+05:30  INFO 17336 --- [studentCRUD2] [RMI TCP Connection(3)-127.0.0.1] org.ehcache.core.EhcacheManager          : Cache 'studentById' removed from EhcacheManager.
+2026-05-27T14:38:52.753+05:30  INFO 17336 --- [studentCRUD2] [RMI TCP Connection(3)-127.0.0.1] org.ehcache.core.EhcacheManager          : Cache 'studentList' removed from EhcacheManager.
+2026-05-27T14:38:57.741+05:30  INFO 7976 --- [studentCRUD2] [main] c.e.s.StudentCrud2Application            : Starting StudentCrud2Application using Java 21.0.11 with PID 7976 (C:\Users\admin\Downloads\studentCRUD2\studentCRUD2\target\classes started by admin in C:\Users\admin\Downloads\studentCRUD2\studentCRUD2)
+2026-05-27T14:38:57.743+05:30 DEBUG 7976 --- [studentCRUD2] [main] c.e.s.StudentCrud2Application            : Running with Spring Boot v3.5.0, Spring v6.2.7
+2026-05-27T14:38:57.744+05:30  INFO 7976 --- [studentCRUD2] [main] c.e.s.StudentCrud2Application            : No active profile set, falling back to 1 default profile: "default"
+2026-05-27T14:38:58.406+05:30  INFO 7976 --- [studentCRUD2] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27T14:38:58.465+05:30  INFO 7976 --- [studentCRUD2] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 48 ms. Found 1 JPA repository interface.
+2026-05-27T14:38:58.915+05:30  INFO 7976 --- [studentCRUD2] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-27T14:38:58.930+05:30  INFO 7976 --- [studentCRUD2] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T14:38:58.931+05:30  INFO 7976 --- [studentCRUD2] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2026-05-27T14:38:58.990+05:30  INFO 7976 --- [studentCRUD2] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-27T14:38:58.990+05:30  INFO 7976 --- [studentCRUD2] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1192 ms
+2026-05-27T14:38:59.527+05:30  INFO 7976 --- [studentCRUD2] [main] org.ehcache.core.EhcacheManager          : Cache 'studentById' created in EhcacheManager.
+2026-05-27T14:38:59.530+05:30  INFO 7976 --- [studentCRUD2] [main] org.ehcache.core.EhcacheManager          : Cache 'studentList' created in EhcacheManager.
+2026-05-27T14:38:59.551+05:30  INFO 7976 --- [studentCRUD2] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/studentCRUD2/studentCRUD2/target/classes/ehcache.xml,Cache=studentById
+2026-05-27T14:38:59.553+05:30  INFO 7976 --- [studentCRUD2] [main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=file./C./Users/admin/Downloads/studentCRUD2/studentCRUD2/target/classes/ehcache.xml,Cache=studentList
+2026-05-27T14:38:59.679+05:30  INFO 7976 --- [studentCRUD2] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-27T14:38:59.735+05:30  INFO 7976 --- [studentCRUD2] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.15.Final
+2026-05-27T14:38:59.773+05:30  INFO 7976 --- [studentCRUD2] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-27T14:39:00.090+05:30  INFO 7976 --- [studentCRUD2] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27T14:39:00.124+05:30  INFO 7976 --- [studentCRUD2] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T14:39:00.489+05:30  INFO 7976 --- [studentCRUD2] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3c9971af
+2026-05-27T14:39:00.492+05:30  INFO 7976 --- [studentCRUD2] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T14:39:00.550+05:30  WARN 7976 --- [studentCRUD2] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27T14:39:00.568+05:30  INFO 7976 --- [studentCRUD2] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.46
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-27T14:39:01.439+05:30  INFO 7976 --- [studentCRUD2] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27T14:39:01.493+05:30  INFO 7976 --- [studentCRUD2] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27T14:39:01.826+05:30  WARN 7976 --- [studentCRUD2] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27T14:39:02.215+05:30  INFO 7976 --- [studentCRUD2] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-05-27T14:39:02.222+05:30  INFO 7976 --- [studentCRUD2] [main] c.e.s.StudentCrud2Application            : Started StudentCrud2Application in 5.082 seconds (process running for 5.838)
+2026-05-27T14:39:08.820+05:30  INFO 7976 --- [studentCRUD2] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27T14:39:08.820+05:30  INFO 7976 --- [studentCRUD2] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-27T14:39:08.821+05:30  INFO 7976 --- [studentCRUD2] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-05-27T14:39:08.878+05:30  INFO 7976 --- [studentCRUD2] [http-nio-8080-exec-2] c.e.s.Controller.StudentController       : Received Request: getStudentById with id=3
+2026-05-27T14:39:08.904+05:30  INFO 7976 --- [studentCRUD2] [http-nio-8080-exec-2] c.e.studentCRUD2.Service.StudentService  : Hitting DB to access student (student id=3)
+2026-05-27T14:39:08.996+05:30  INFO 7976 --- [studentCRUD2] [http-nio-8080-exec-2] c.e.studentCRUD2.Service.StudentService  : Taken 92ms to get student 3 
